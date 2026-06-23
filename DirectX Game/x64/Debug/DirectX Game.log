@@ -1,0 +1,11 @@
+﻿  AppWindow.cpp
+C:\Users\USER\source\repos\DirectX Game\DirectX Game\AppWindow.cpp(287,82): warning C4267: 'argument': conversion from 'size_t' to 'UINT', possible loss of data
+C:\Users\USER\source\repos\DirectX Game\DirectX Game\AppWindow.cpp(425,57): warning C4267: 'argument': conversion from 'size_t' to 'UINT', possible loss of data
+C:\Users\USER\source\repos\DirectX Game\DirectX Game\AppWindow.cpp(462,30): warning C4244: '=': conversion from 'DWORD' to 'float', possible loss of data
+  DeviceContext.cpp
+  IndexBuffer.cpp
+  main.cpp
+  Generating Code...
+  DirectX Game.vcxproj -> C:\Users\USER\source\repos\DirectX Game\x64\Debug\DirectX Game.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
